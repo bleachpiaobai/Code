@@ -1,0 +1,12 @@
+# Obsidian 配置
+.obsidian/
+.claudian/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
