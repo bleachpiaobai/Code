@@ -1,11 +1,11 @@
-# C++ 与 Python 对比速查
+# **C++ 与 Python 对比速查**
 
 > C++ 和 Python 是两种不同范式的语言，但基本编程概念是相通的。
 > 本页帮你**通过已知的 Python 知识来理解对应的 C++ 概念**。
 
 ---
 
-## 一、目录结构对照
+## **一、目录结构对照**
 
 | 概念 | C++_Note | Python_Note |
 |:----|:---------|:------------|
@@ -20,7 +20,7 @@
 
 ---
 
-## 二、语法对比速查
+## **二、语法对比速查**
 
 ### 变量与类型
 
@@ -35,13 +35,13 @@ auto y = 10;          // 自动推导
 ```
 
 ```python
-# Python
+# **Python**
 x = 5
 pi = 3.14
 c = 'A'
 flag = True
 s = "hello"
-# Python 全部自动推导类型
+# **Python 全部自动推导类型**
 ```
 
 ### 输入输出
@@ -58,7 +58,7 @@ cout << "你输入了: " << x << endl;
 ```
 
 ```python
-# Python
+# **Python**
 x = input("请输入: ")
 print(f"你输入了: {x}")
 ```
@@ -107,17 +107,17 @@ for (int v : arr) {
 ```
 
 ```python
-# Python for 循环
+# **Python for 循环**
 for i in range(5):
     print(i)
 
-# Python while 循环
+# **Python while 循环**
 i = 0
 while i < 5:
     print(i)
     i += 1
 
-# Python for-in 循环
+# **Python for-in 循环**
 for v in [1, 2, 3]:
     print(v)
 ```
@@ -135,11 +135,11 @@ int result = add(3, 5);
 ```
 
 ```python
-# Python 函数
+# **Python 函数**
 def add(a, b):
     return a + b
 
-# 调用
+# **调用**
 result = add(3, 5)
 ```
 
@@ -170,19 +170,19 @@ dog.speak();
 ```
 
 ```python
-# Python
+# **Python**
 class Animal:
     def __init__(self, name):
         self.name = name
     def speak(self):
         print("...")
 
-# 继承
+# **继承**
 class Dog(Animal):
     def speak(self):
         print("汪汪！")
 
-# 创建对象
+# **创建对象**
 dog = Dog("旺财")
 dog.speak()
 ```
@@ -199,7 +199,7 @@ try {
 ```
 
 ```python
-# Python
+# **Python**
 try:
     raise ValueError("出错了")
 except ValueError as e:
@@ -208,7 +208,7 @@ except ValueError as e:
 
 ---
 
-## 三、C++ 有但 Python 没有的概念
+## **三、C++ 有但 Python 没有的概念**
 
 > 这些是学习 C++ 的**难点**，也是 C++ 和 Python **差异最大**的地方：
 
@@ -224,7 +224,7 @@ except ValueError as e:
 | [[../高级特性/关键字/1.explicit\|explicit]] | ⭐⭐ | 类型转换控制，Python 无此概念 |
 | [[../高级特性/关键字/3.static\|static]] | ⭐⭐ | 静态成员/变量，Python 用类变量代替 |
 
-## 四、Python 有但 C++ 没有的概念
+## **四、Python 有但 C++ 没有的概念**
 
 | 概念 | Python | C++ 替代方案 |
 |:----|:-------|:-------------|
